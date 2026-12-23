@@ -1,6 +1,6 @@
-# StudyDesk
+# Custora
 
-Modular Django project structure for the **StudyDesk** academic assignment ordering and management platform.
+Modular Django project structure for **Custora**, a customer and order management platform.
 
 ## Project Structure
 

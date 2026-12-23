@@ -1,5 +1,5 @@
 """
-URL configuration for StudyDesk (config project).
+URL configuration for Custora (config project).
 """
 
 from django.conf import settings

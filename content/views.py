@@ -2,7 +2,7 @@ from django.shortcuts import render
 
 
 def home(request):
-    """Render the initial StudyDesk public home page."""
+    """Render the initial Custora public home page."""
     return render(request, "content/home.html")
 
 

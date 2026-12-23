@@ -31,7 +31,7 @@ class ProjectSetupTests(TestCase):
 
     def test_all_module_routes_render_with_base_template(self):
         route_checks = [
-            ("content:home", "content/home.html", "Streamlined assignment ordering"),
+            ("content:home", "content/home.html", "Streamlined customer and order management"),
             ("content:services", "content/services.html", "Services"),
             ("content:pricing", "content/pricing.html", "Pricing"),
             ("customers:index", "customers/index.html", "Customer Accounts"),

@@ -77,7 +77,7 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
 
-    # StudyDesk Apps
+    # Custora Apps
     'content',
     'customers',
     'orders',
