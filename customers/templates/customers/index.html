@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block title %}Customer Accounts{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <div class="container">
+        <h1>Customer Accounts</h1>
+        <p>User Panel module prepared under the <code>customers</code> app.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="status-panel">
+            <strong>Planned Account Fields</strong>
+            <ul class="field-list">
+                <li>Full name</li>
+                <li>Email address</li>
+                <li>Password (stored securely via Django authentication hashing)</li>
+                <li>Contact number</li>
+            </ul>
+        </div>
+    </div>
+</section>
+{% endblock %}

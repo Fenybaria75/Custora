@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block title %}Admin Dashboard{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <div class="container">
+        <h1>Admin Dashboard</h1>
+        <p>Web Admin module prepared under the <code>dashboard</code> app to coordinate all portal operations.</p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="section-header">
+            <h2>Administrator Managed Information</h2>
+            <p>Core resources planned for centralized web administration across dedicated apps.</p>
+        </div>
+
+        <div class="card-grid">
+            {% for area in managed_areas %}
+            <article class="card">
+                <span class="card-tag">Managed Resource</span>
+                <h3>{{ area.name }}</h3>
+                <p>{{ area.description }}</p>
+            </article>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+{% endblock %}
