@@ -1,6 +1,6 @@
-# AssignmentPortal
+# StudyDesk
 
-Week 1 Django project initialization and modular folder structure for the **AssignmentPortal** platform.
+Modular Django project structure for the **StudyDesk** academic assignment ordering and management platform.
 
 ## Project Structure
 

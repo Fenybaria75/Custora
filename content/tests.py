@@ -4,8 +4,8 @@ from django.test import TestCase
 from django.urls import reverse
 
 
-class Week1ProjectSetupTests(TestCase):
-    """Verify Week 1 apps, URLs, templates, static, and media configuration."""
+class ProjectSetupTests(TestCase):
+    """Verify registered apps, URLs, templates, static, and media configuration."""
 
     def test_project_apps_are_registered(self):
         expected_apps = [

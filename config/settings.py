@@ -77,7 +77,7 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
 
-    # AssignmentPortal Apps
+    # StudyDesk Apps
     'content',
     'customers',
     'orders',

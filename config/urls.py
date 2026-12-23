@@ -1,5 +1,5 @@
 """
-URL configuration for AssignmentPortal (config project).
+URL configuration for StudyDesk (config project).
 """
 
 from django.conf import settings
