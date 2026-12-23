@@ -1,0 +1,38 @@
+<footer class="site-footer">
+    <div class="container footer-grid">
+        <div class="footer-brand">
+            <div class="brand">
+                <span class="brand-mark" aria-hidden="true">AP</span>
+                <span class="brand-text">Assignment<strong>Portal</strong></span>
+            </div>
+            <p class="footer-note">Structured academic assignment management built with Django.</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Public Website</h4>
+            <ul>
+                <li><a href="{% url 'content:home' %}">Home</a></li>
+                <li><a href="{% url 'content:services' %}">Services</a></li>
+                <li><a href="{% url 'content:pricing' %}">Pricing</a></li>
+                <li><a href="{% url 'contact:index' %}">Contact Enquiries</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Portals</h4>
+            <ul>
+                <li><a href="{% url 'customers:index' %}">Customer Accounts</a></li>
+                <li><a href="{% url 'orders:index' %}">Assignment Orders</a></li>
+                <li><a href="{% url 'payments:index' %}">Payments</a></li>
+                <li><a href="{% url 'dashboard:index' %}">Admin Dashboard</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+            <span>&copy; <span id="current-year">2026</span> AssignmentPortal. All rights reserved.</span>
+            <span>Week 1 &middot; Project Initialization</span>
+        </div>
+    </div>
+</footer>

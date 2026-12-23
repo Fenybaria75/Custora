@@ -1,0 +1,24 @@
+<header class="site-header">
+    <div class="container nav-container">
+        <a class="brand" href="{% url 'content:home' %}">
+            <span class="brand-mark" aria-hidden="true">AP</span>
+            <span class="brand-text">Assignment<strong>Portal</strong></span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+            <span class="nav-toggle-bar"></span>
+            <span class="nav-toggle-bar"></span>
+            <span class="nav-toggle-bar"></span>
+        </button>
+
+        <nav id="primary-nav" class="nav-links" aria-label="Primary">
+            <a href="{% url 'content:home' %}" class="{% if request.resolver_match.view_name == 'content:home' %}active{% endif %}">Home</a>
+            <a href="{% url 'content:services' %}" class="{% if request.resolver_match.view_name == 'content:services' %}active{% endif %}">Services</a>
+            <a href="{% url 'content:pricing' %}" class="{% if request.resolver_match.view_name == 'content:pricing' %}active{% endif %}">Pricing</a>
+            <a href="{% url 'orders:index' %}" class="{% if request.resolver_match.app_name == 'orders' %}active{% endif %}">Orders</a>
+            <a href="{% url 'customers:index' %}" class="{% if request.resolver_match.app_name == 'customers' %}active{% endif %}">Account</a>
+            <a href="{% url 'contact:index' %}" class="{% if request.resolver_match.app_name == 'contact' %}active{% endif %}">Contact</a>
+            <a href="{% url 'dashboard:index' %}" class="nav-cta {% if request.resolver_match.app_name == 'dashboard' %}active{% endif %}">Admin Panel</a>
+        </nav>
+    </div>
+</header>

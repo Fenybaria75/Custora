@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <div class="container">
+        <span class="hero-badge">Week 1 &middot; Project Initialized</span>
+        <h1>Streamlined assignment ordering and management.</h1>
+        <p>
+            AssignmentPortal connects the public website, customer order portal, and web administration
+            modules inside a clean, modular Django project structure.
+        </p>
+        <div class="hero-actions">
+            <a class="btn btn-primary" href="{% url 'orders:index' %}">Explore Orders Module</a>
+            <a class="btn btn-outline" href="{% url 'dashboard:index' %}">Open Admin Overview</a>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="section-header">
+            <h2>Project Modules</h2>
+            <p>Each functional area is separated into its own Django app for clean maintenance and scaling.</p>
+        </div>
+
+        <div class="card-grid">
+            <article class="card">
+                <span class="card-tag">Public Website</span>
+                <h3>Content</h3>
+                <p>Landing page, service catalog, and pricing information rendered with shared base templates.</p>
+                <a class="card-link" href="{% url 'content:services' %}">View Services &rarr;</a>
+            </article>
+
+            <article class="card">
+                <span class="card-tag">User Panel</span>
+                <h3>Customer Accounts</h3>
+                <p>Dedicated app prepared for registration, login, and profile data (name, email, password, contact number).</p>
+                <a class="card-link" href="{% url 'customers:index' %}">Open Customers &rarr;</a>
+            </article>
+
+            <article class="card">
+                <span class="card-tag">User Panel</span>
+                <h3>Assignment Orders</h3>
+                <p>Isolated module for submitting, tracking, and managing customer assignment orders and uploaded files.</p>
+                <a class="card-link" href="{% url 'orders:index' %}">Open Orders &rarr;</a>
+            </article>
+
+            <article class="card">
+                <span class="card-tag">Web Admin</span>
+                <h3>Admin Dashboard</h3>
+                <p>Central management area overseeing customers, orders, payments, enquiries, services, and pricing.</p>
+                <a class="card-link" href="{% url 'dashboard:index' %}">Open Dashboard &rarr;</a>
+            </article>
+
+            <article class="card">
+                <span class="card-tag">Web Admin</span>
+                <h3>Payments</h3>
+                <p>Separated module for payment records, invoice tracking, and settlement status management.</p>
+                <a class="card-link" href="{% url 'payments:index' %}">Open Payments &rarr;</a>
+            </article>
+
+            <article class="card">
+                <span class="card-tag">Web Admin</span>
+                <h3>Contact Enquiries</h3>
+                <p>Dedicated space for customer messages, support enquiries, and administrator responses.</p>
+                <a class="card-link" href="{% url 'contact:index' %}">Open Contact &rarr;</a>
+            </article>
+        </div>
+    </div>
+</section>
+{% endblock %}
